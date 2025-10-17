@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">myFirstApp</string>
+    <string name="blue_0_255">Blue (0-255)</string>
+    <string name="show_color">Show Color</string>
+    <string name="green_0_255">Green (0-255)</string>
+    <string name="red_0_255">Red (0-255)</string>
+    <string name="define_rgb_color_0_255">Define RGB Color (0-255)</string>
+</resources>
